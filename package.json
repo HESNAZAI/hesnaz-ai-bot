@@ -1,6 +1,10 @@
 {
   "name": "hesnaz-ai-bot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
-  "description": "HESNAZ AI - Telegram content assistant bot"
+  "type": "module",
+  "description": "HESNAZ AI - Telegram content assistant bot",
+  "engines": {
+    "node": ">=20"
+  }
 }
